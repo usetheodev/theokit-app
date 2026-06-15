@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "project": "theokit-app",
+  "services": [
+    {
+      "name": "web",
+      "runtime": "node",
+      "type": "server",
+      "port": 8080,
+      "proxy": "/web",
+      "dev": "node server.js",
+      "start": "node server.js",
+      "healthcheck": "/health",
+      "cors": false,
+      "passSetCookie": false
+    }
+  ]
+}
